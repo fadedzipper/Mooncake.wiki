@@ -1,6 +1,3 @@
-Welcome to the Mooncake wiki!
-# [RFC] Add MemFabric Transport to TENT and Extend Toward GVA-Based Offload
-
 ## Summary
 
 This RFC proposes integrating MemFabric into Mooncake TENT through a **1 + 1 + N** roadmap, progressively introducing point-to-point transfer, heterogeneous interconnect support, and GVA (Global Virtual Address, used to provide unified addressing for memory resources across nodes) memory access to extend Mooncake's capabilities.
